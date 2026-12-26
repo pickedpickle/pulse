@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-26T19:24:39+00:00",
+  "updated_at": "2026-12-26T22:55:03+00:00",
   "summary": {
     "total": 15,
-    "up": 11,
-    "slow": 4,
-    "down": 0
+    "up": 10,
+    "slow": 2,
+    "down": 3
   },
   "services": [
     {
       "id": "mailru",
       "name": "Mail.ru",
       "category": "VK",
-      "status": "up",
+      "status": "slow",
       "http_code": 200,
-      "response_ms": 2000,
+      "response_ms": 17537,
       "error": null
     },
     {
@@ -22,17 +22,17 @@
       "category": "VK",
       "status": "up",
       "http_code": 200,
-      "response_ms": 998,
+      "response_ms": 993,
       "error": null
     },
     {
       "id": "vtb",
       "name": "ВТБ",
       "category": "Банки",
-      "status": "up",
-      "http_code": 200,
-      "response_ms": 3431,
-      "error": null
+      "status": "down",
+      "http_code": null,
+      "response_ms": 15397,
+      "error": "<urlopen error timed out>"
     },
     {
       "id": "sber",
@@ -40,7 +40,7 @@
       "category": "Банки",
       "status": "up",
       "http_code": 200,
-      "response_ms": 738,
+      "response_ms": 1708,
       "error": null
     },
     {
@@ -49,35 +49,35 @@
       "category": "Банки",
       "status": "up",
       "http_code": 200,
-      "response_ms": 921,
+      "response_ms": 1016,
       "error": null
     },
     {
       "id": "gosuslugi",
       "name": "Госуслуги",
       "category": "Госсервисы",
-      "status": "slow",
+      "status": "up",
       "http_code": 200,
-      "response_ms": 5018,
+      "response_ms": 2014,
       "error": null
     },
     {
       "id": "ozon",
       "name": "Ozon",
       "category": "Маркетплейсы",
-      "status": "slow",
-      "http_code": 307,
-      "response_ms": 27854,
-      "error": null
+      "status": "down",
+      "http_code": null,
+      "response_ms": 30032,
+      "error": "<urlopen error timed out>"
     },
     {
       "id": "wildberries",
       "name": "Wildberries",
       "category": "Маркетплейсы",
-      "status": "slow",
-      "http_code": 498,
-      "response_ms": 930,
-      "error": null
+      "status": "down",
+      "http_code": null,
+      "response_ms": 15016,
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "id": "telegram",
@@ -85,7 +85,7 @@
       "category": "Мессенджеры",
       "status": "up",
       "http_code": 200,
-      "response_ms": 388,
+      "response_ms": 538,
       "error": null
     },
     {
@@ -94,7 +94,7 @@
       "category": "Сервисы",
       "status": "up",
       "http_code": 200,
-      "response_ms": 1111,
+      "response_ms": 1260,
       "error": null
     },
     {
@@ -103,7 +103,7 @@
       "category": "Сервисы",
       "status": "slow",
       "http_code": 429,
-      "response_ms": 789,
+      "response_ms": 611,
       "error": null
     },
     {
@@ -112,7 +112,7 @@
       "category": "Яндекс",
       "status": "up",
       "http_code": 200,
-      "response_ms": 1229,
+      "response_ms": 1637,
       "error": null
     },
     {
@@ -121,7 +121,7 @@
       "category": "Яндекс",
       "status": "up",
       "http_code": 200,
-      "response_ms": 1405,
+      "response_ms": 1757,
       "error": null
     },
     {
@@ -130,7 +130,7 @@
       "category": "Яндекс",
       "status": "up",
       "http_code": 200,
-      "response_ms": 783,
+      "response_ms": 1140,
       "error": null
     },
     {
@@ -139,7 +139,7 @@
       "category": "Яндекс",
       "status": "up",
       "http_code": 200,
-      "response_ms": 1140,
+      "response_ms": 1611,
       "error": null
     }
   ]
