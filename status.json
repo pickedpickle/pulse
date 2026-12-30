@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-30T15:01:18+00:00",
+  "updated_at": "2026-12-30T21:09:41+00:00",
   "summary": {
     "total": 15,
-    "up": 10,
-    "slow": 5,
-    "down": 0
+    "up": 12,
+    "slow": 2,
+    "down": 1
   },
   "services": [
     {
@@ -13,7 +13,7 @@
       "category": "VK",
       "status": "up",
       "http_code": 200,
-      "response_ms": 1797,
+      "response_ms": 2564,
       "error": null
     },
     {
@@ -22,7 +22,7 @@
       "category": "VK",
       "status": "up",
       "http_code": 200,
-      "response_ms": 1083,
+      "response_ms": 1045,
       "error": null
     },
     {
@@ -31,7 +31,7 @@
       "category": "Банки",
       "status": "up",
       "http_code": 200,
-      "response_ms": 2223,
+      "response_ms": 1892,
       "error": null
     },
     {
@@ -40,7 +40,7 @@
       "category": "Банки",
       "status": "up",
       "http_code": 200,
-      "response_ms": 709,
+      "response_ms": 1238,
       "error": null
     },
     {
@@ -49,16 +49,16 @@
       "category": "Банки",
       "status": "up",
       "http_code": 200,
-      "response_ms": 1291,
+      "response_ms": 1138,
       "error": null
     },
     {
       "id": "gosuslugi",
       "name": "Госуслуги",
       "category": "Госсервисы",
-      "status": "slow",
+      "status": "up",
       "http_code": 200,
-      "response_ms": 16425,
+      "response_ms": 2054,
       "error": null
     },
     {
@@ -67,17 +67,17 @@
       "category": "Маркетплейсы",
       "status": "slow",
       "http_code": 307,
-      "response_ms": 21110,
+      "response_ms": 19396,
       "error": null
     },
     {
       "id": "wildberries",
       "name": "Wildberries",
       "category": "Маркетплейсы",
-      "status": "slow",
-      "http_code": 498,
-      "response_ms": 899,
-      "error": null
+      "status": "down",
+      "http_code": null,
+      "response_ms": 15016,
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "id": "telegram",
@@ -85,16 +85,16 @@
       "category": "Мессенджеры",
       "status": "up",
       "http_code": 200,
-      "response_ms": 299,
+      "response_ms": 580,
       "error": null
     },
     {
       "id": "rutube",
       "name": "RUTUBE",
       "category": "Сервисы",
-      "status": "slow",
+      "status": "up",
       "http_code": 200,
-      "response_ms": 16633,
+      "response_ms": 874,
       "error": null
     },
     {
@@ -103,7 +103,7 @@
       "category": "Сервисы",
       "status": "slow",
       "http_code": 429,
-      "response_ms": 292,
+      "response_ms": 351,
       "error": null
     },
     {
@@ -112,7 +112,7 @@
       "category": "Яндекс",
       "status": "up",
       "http_code": 200,
-      "response_ms": 1573,
+      "response_ms": 1793,
       "error": null
     },
     {
@@ -121,7 +121,7 @@
       "category": "Яндекс",
       "status": "up",
       "http_code": 200,
-      "response_ms": 1618,
+      "response_ms": 1788,
       "error": null
     },
     {
@@ -130,7 +130,7 @@
       "category": "Яндекс",
       "status": "up",
       "http_code": 200,
-      "response_ms": 760,
+      "response_ms": 1146,
       "error": null
     },
     {
@@ -139,7 +139,7 @@
       "category": "Яндекс",
       "status": "up",
       "http_code": 200,
-      "response_ms": 1179,
+      "response_ms": 1697,
       "error": null
     }
   ]
