@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-31T16:42:22+00:00",
+  "updated_at": "2026-12-31T22:14:30+00:00",
   "summary": {
     "total": 15,
-    "up": 12,
-    "slow": 2,
+    "up": 11,
+    "slow": 3,
     "down": 1
   },
   "services": [
@@ -13,7 +13,7 @@
       "category": "VK",
       "status": "up",
       "http_code": 200,
-      "response_ms": 2565,
+      "response_ms": 2420,
       "error": null
     },
     {
@@ -22,7 +22,7 @@
       "category": "VK",
       "status": "up",
       "http_code": 200,
-      "response_ms": 1019,
+      "response_ms": 1109,
       "error": null
     },
     {
@@ -31,7 +31,7 @@
       "category": "Банки",
       "status": "up",
       "http_code": 200,
-      "response_ms": 1683,
+      "response_ms": 2811,
       "error": null
     },
     {
@@ -40,7 +40,7 @@
       "category": "Банки",
       "status": "up",
       "http_code": 200,
-      "response_ms": 986,
+      "response_ms": 2522,
       "error": null
     },
     {
@@ -49,17 +49,17 @@
       "category": "Банки",
       "status": "up",
       "http_code": 200,
-      "response_ms": 1052,
+      "response_ms": 1061,
       "error": null
     },
     {
       "id": "gosuslugi",
       "name": "Госуслуги",
       "category": "Госсервисы",
-      "status": "up",
-      "http_code": 200,
-      "response_ms": 1819,
-      "error": null
+      "status": "down",
+      "http_code": null,
+      "response_ms": 33021,
+      "error": "<urlopen error timed out>"
     },
     {
       "id": "ozon",
@@ -67,17 +67,17 @@
       "category": "Маркетплейсы",
       "status": "slow",
       "http_code": 307,
-      "response_ms": 19414,
+      "response_ms": 22639,
       "error": null
     },
     {
       "id": "wildberries",
       "name": "Wildberries",
       "category": "Маркетплейсы",
-      "status": "down",
-      "http_code": null,
-      "response_ms": 15016,
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "status": "slow",
+      "http_code": 498,
+      "response_ms": 848,
+      "error": null
     },
     {
       "id": "telegram",
@@ -85,7 +85,7 @@
       "category": "Мессенджеры",
       "status": "up",
       "http_code": 200,
-      "response_ms": 550,
+      "response_ms": 367,
       "error": null
     },
     {
@@ -94,7 +94,7 @@
       "category": "Сервисы",
       "status": "up",
       "http_code": 200,
-      "response_ms": 608,
+      "response_ms": 993,
       "error": null
     },
     {
@@ -102,9 +102,9 @@
       "name": "Авито",
       "category": "Сервисы",
       "status": "slow",
-      "http_code": null,
-      "response_ms": 15046,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "http_code": 429,
+      "response_ms": 586,
+      "error": null
     },
     {
       "id": "dzen",
@@ -112,7 +112,7 @@
       "category": "Яндекс",
       "status": "up",
       "http_code": 200,
-      "response_ms": 1645,
+      "response_ms": 1292,
       "error": null
     },
     {
@@ -121,7 +121,7 @@
       "category": "Яндекс",
       "status": "up",
       "http_code": 200,
-      "response_ms": 1740,
+      "response_ms": 3916,
       "error": null
     },
     {
@@ -130,7 +130,7 @@
       "category": "Яндекс",
       "status": "up",
       "http_code": 200,
-      "response_ms": 1089,
+      "response_ms": 1085,
       "error": null
     },
     {
@@ -139,7 +139,7 @@
       "category": "Яндекс",
       "status": "up",
       "http_code": 200,
-      "response_ms": 1583,
+      "response_ms": 1242,
       "error": null
     }
   ]
